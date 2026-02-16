@@ -114,7 +114,7 @@ class MainActivity : AppCompatActivity() {
             .url("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent")
             .post(requestBody)
             .addHeader("Content-Type", "application/json")
-            .addHeader("x-goog-api-key", "AIzaSyDWLQ4TF20yqR8XjIyWoFTgtcHmGi5DUm8")
+            .addHeader("x-goog-api-key", "")    // enter secret here
             .build()
 
         // Execute the request
